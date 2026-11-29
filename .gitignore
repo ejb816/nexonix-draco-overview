@@ -1,0 +1,6 @@
+# IntelliJ IDEA project settings
+.idea/
+*.iml
+
+# macOS Finder metadata
+.DS_Store
